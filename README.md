@@ -2,7 +2,7 @@
 
 This project provides a Gradio-based web application that allows users to interact with an SQLite database using natural language queries. It leverages the LangChain library and OpenAI's language model to convert plain English questions into SQL queries and execute them on the provided database.
 
-Try the app: 
+Try the app: https://huggingface.co/spaces/iHUB/text-to-sql
 
 
 
@@ -69,8 +69,8 @@ This application can be deployed on Hugging Face Spaces or any other platform th
 
 ## Example Queries
 
-- "How many rows are there?"
-- "What is the total revenue by month?"
+- "How many products are currently in stock?"
+- "What are the top 5 most expensive products?"
 - "Which product line had the largest revenue?"
 - "Which day of the week has the best average ratings for each branch?"
 
