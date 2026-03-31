@@ -1,5 +1,2 @@
-gradio
-langchain
-langchain_community
-langchain_experimental
-openai
+gradio>=4.0.0
+requests>=2.31.0
