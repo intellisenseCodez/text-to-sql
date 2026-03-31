@@ -2,9 +2,8 @@
 
 This project provides a Gradio-based web application that allows users to interact with an SQLite database using natural language queries. It leverages the LangChain library and OpenAI's language model to convert plain English questions into SQL queries and execute them on the provided database.
 
-Try the app: https://sabagul-text-to-sql.hf.space/
+Try the app: 
 
-![Alt text](tts.png)
 
 
 ## Features
@@ -20,7 +19,7 @@ To set up and run this application locally, follow these steps:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Saba-Gul/Text-to-SQL.git
+git clone https://github.com/intellisenseCodez/text-to-sql
 cd text-to-sql
 ```
 
@@ -43,6 +42,7 @@ Create a `.env` file in the root of the project and add your OpenAI API key:
 
 ```
 OPENAI_API_KEY=your-openai-api-key-here
+GROQ_API_TOKEN=your-groq-api-key-here
 ```
 
 ### 5. Run the Application
